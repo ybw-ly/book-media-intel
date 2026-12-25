@@ -1,0 +1,43 @@
+{
+  "regions": [
+    {"id": "europe", "label": "欧洲", "en": "EUROPE"},
+    {"id": "north-america", "label": "北美", "en": "NORTH AMERICA"},
+    {"id": "east-asia", "label": "东亚", "en": "EAST ASIA"},
+    {"id": "south-asia", "label": "南亚", "en": "SOUTH ASIA"},
+    {"id": "southeast-asia", "label": "东南亚", "en": "SOUTHEAST ASIA"},
+    {"id": "middle-east", "label": "中东与北非", "en": "MIDDLE EAST & NORTH AFRICA"},
+    {"id": "africa", "label": "非洲", "en": "AFRICA"},
+    {"id": "latin-america", "label": "拉美", "en": "LATIN AMERICA"},
+    {"id": "oceania", "label": "大洋洲", "en": "OCEANIA"},
+    {"id": "international", "label": "国际组织", "en": "INTERNATIONAL ORGANISATIONS"}
+  ],
+  "countries": {
+    "US": "north-america", "CA": "north-america",
+    "GB": "europe", "IE": "europe", "FR": "europe", "DE": "europe", "IT": "europe", "ES": "europe", "PT": "europe",
+    "NL": "europe", "BE": "europe", "LU": "europe", "CH": "europe", "AT": "europe", "SE": "europe", "NO": "europe",
+    "DK": "europe", "FI": "europe", "IS": "europe", "PL": "europe", "CZ": "europe", "SK": "europe", "HU": "europe",
+    "RO": "europe", "BG": "europe", "GR": "europe", "HR": "europe", "SI": "europe", "RS": "europe", "UA": "europe",
+    "RU": "europe", "BY": "europe", "EE": "europe", "LV": "europe", "LT": "europe", "AL": "europe", "BA": "europe",
+    "ME": "europe", "MK": "europe", "MD": "europe", "GE": "europe", "AM": "europe", "AZ": "europe",
+    "CN": "east-asia", "HK": "east-asia", "TW": "east-asia", "JP": "east-asia", "KR": "east-asia", "MO": "east-asia",
+    "SG": "southeast-asia", "MY": "southeast-asia", "TH": "southeast-asia", "VN": "southeast-asia", "ID": "southeast-asia",
+    "PH": "southeast-asia", "KH": "southeast-asia", "LA": "southeast-asia", "MM": "southeast-asia", "BN": "southeast-asia",
+    "IN": "south-asia", "PK": "south-asia", "BD": "south-asia", "LK": "south-asia", "NP": "south-asia", "BT": "south-asia", "MV": "south-asia",
+    "AE": "middle-east", "SA": "middle-east", "QA": "middle-east", "KW": "middle-east", "BH": "middle-east", "OM": "middle-east",
+    "IL": "middle-east", "TR": "middle-east", "IR": "middle-east", "EG": "middle-east", "LB": "middle-east", "JO": "middle-east",
+    "SY": "middle-east", "IQ": "middle-east", "YE": "middle-east", "PS": "middle-east", "MA": "middle-east", "DZ": "middle-east",
+    "TN": "middle-east", "LY": "middle-east", "MENA": "middle-east",
+    "NG": "africa", "ZA": "africa", "KE": "africa", "GH": "africa", "ET": "africa", "TZ": "africa", "UG": "africa",
+    "RW": "africa", "SN": "africa", "CI": "africa", "CM": "africa", "ZW": "africa", "ZM": "africa", "BW": "africa",
+    "NA": "africa", "MZ": "africa", "AO": "africa", "CD": "africa", "CG": "africa", "ML": "africa", "BF": "africa",
+    "NE": "africa", "TD": "africa", "SO": "africa", "SS": "africa", "LR": "africa", "SL": "africa", "GM": "africa",
+    "GN": "africa", "GA": "africa", "MG": "africa", "MU": "africa", "MW": "africa", "LS": "africa", "SZ": "africa",
+    "AR": "latin-america", "BR": "latin-america", "MX": "latin-america", "CO": "latin-america", "CL": "latin-america",
+    "PE": "latin-america", "VE": "latin-america", "EC": "latin-america", "BO": "latin-america", "PY": "latin-america",
+    "UY": "latin-america", "CU": "latin-america", "DO": "latin-america", "GT": "latin-america", "CR": "latin-america",
+    "PA": "latin-america", "HN": "latin-america", "SV": "latin-america", "NI": "latin-america", "PR": "latin-america",
+    "JM": "latin-america", "TT": "latin-america",
+    "AU": "oceania", "NZ": "oceania", "FJ": "oceania", "PG": "oceania",
+    "INTL": "international", "GLOBAL": "international"
+  }
+}

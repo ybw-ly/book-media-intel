@@ -1,0 +1,99 @@
+{
+ "checks": [
+  {
+   "name": "world cards rendered",
+   "ok": true,
+   "detail": "20"
+  },
+  {
+   "name": "world desktop no horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "region tabs rendered",
+   "ok": true,
+   "detail": "11"
+  },
+  {
+   "name": "region note mentions regions/sources",
+   "ok": true,
+   "detail": "共 89 个活跃国际信源 · 8 个地区有更新 · 不含中国大陆来源 · 东南亚暂无稳定一手 RSS 源"
+  },
+  {
+   "name": "europe tab active",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "europe results loaded",
+   "ok": true,
+   "detail": "共 164 条情报链 · 169 条报道 · 7 天窗口 · 欧洲"
+  },
+  {
+   "name": "europe cards show 欧洲 region pill",
+   "ok": true,
+   "detail": "['欧洲', '欧洲', '欧洲', '欧洲']"
+  },
+  {
+   "name": "world search summary visible",
+   "ok": true,
+   "detail": "SEARCH SUMMARY 「Netflix」国际搜索汇总 7 天窗口 · 欧洲 1 命中报道 1 独立信源 1 原始语种 12-18 17:1 窗口内跨度 "
+  },
+  {
+   "name": "south asia results loaded",
+   "ok": true,
+   "detail": "共 30 条情报链 · 30 条报道 · 7 天窗口 · 南亚"
+  },
+  {
+   "name": "south asia cards show 南亚",
+   "ok": true,
+   "detail": "['南亚', '南亚', '南亚']"
+  },
+  {
+   "name": "southeast asia empty state explains gap",
+   "ok": true,
+   "detail": "◇\n东南亚暂缺稳定一手信源\n\n我们探测了 Jakarta Post、CNA、VNExpress、Bangkok Post、The Star 等候选：多数只提供综合生活/娱乐 RSS"
+  },
+  {
+   "name": "hours switch to 3 days",
+   "ok": true,
+   "detail": "共 556 条情报链 · 582 条报道 · 3 天窗口"
+  },
+  {
+   "name": "world manual translate works",
+   "ok": true,
+   "detail": "中译观看：韩孝珠和孔明在“On Your Ground”预告片中获得初恋的第二次机会"
+  },
+  {
+   "name": "world save works",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "world unsave works",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "world load more works",
+   "ok": true,
+   "detail": "20->40"
+  },
+  {
+   "name": "world mobile no horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "world mobile region switch",
+   "ok": true,
+   "detail": "共 28 条情报链 · 28 条报道 · 7 天窗口 · 拉美"
+  }
+ ],
+ "console_errors": [],
+ "page_errors": [],
+ "failed_requests": [],
+ "passed": 18,
+ "failed": 0
+}

@@ -1,0 +1,139 @@
+{
+ "checks": [
+  {
+   "name": "desktop feed cards rendered",
+   "ok": true,
+   "detail": "20"
+  },
+  {
+   "name": "desktop no horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "desktop KPI loaded",
+   "ok": true,
+   "detail": "articles=606"
+  },
+  {
+   "name": "chain expand works",
+   "ok": true,
+   "detail": "12-18 11:23\nPixel Scroll 12/17/26 How Do You Polish A Scroll? With Pixels Of Cou"
+  },
+  {
+   "name": "desk filter books active",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "desk filter updates results",
+   "ok": true,
+   "detail": "共 199 条情报链 · 202 条报道 · 3 天窗口"
+  },
+  {
+   "name": "region filter europe active",
+   "ok": true,
+   "detail": "option compact-opt active"
+  },
+  {
+   "name": "region filter updates results",
+   "ok": true,
+   "detail": "共 116 条情报链 · 121 条报道 · 3 天窗口"
+  },
+  {
+   "name": "region active chip shown",
+   "ok": true,
+   "detail": "地区：欧洲 ×"
+  },
+  {
+   "name": "search summary visible",
+   "ok": true,
+   "detail": "SEARCH SUMMARY 「Netflix」搜索汇总 3 天窗口 31 命中报道 8 独立信源 1 原始语种 12-18 01:0 最早 / 12-20  "
+  },
+  {
+   "name": "search has hits",
+   "ok": true,
+   "detail": "20"
+  },
+  {
+   "name": "manual translate works",
+   "ok": true,
+   "detail": "中译Pixel Scroll 12/19/26 当像素出现在标题中时，这是一个非常、非常、非常卷的世界"
+  },
+  {
+   "name": "watchlist add works",
+   "ok": true,
+   "detail": "Netflix\n×"
+  },
+  {
+   "name": "watch-only filter works",
+   "ok": true,
+   "detail": "共 30 条情报链 · 31 条报道 · 3 天窗口"
+  },
+  {
+   "name": "auto translate produced title",
+   "ok": true,
+   "detail": "3"
+  },
+  {
+   "name": "briefing has 4 sections",
+   "ok": true,
+   "detail": "4"
+  },
+  {
+   "name": "briefing section titles",
+   "ok": true,
+   "detail": "['出版业', '新书与书评', '剧集与改编', '桌面出版与印艺']"
+  },
+  {
+   "name": "briefing has items",
+   "ok": true,
+   "detail": "32"
+  },
+  {
+   "name": "briefing no horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "briefing PDF generated",
+   "ok": true,
+   "detail": "595763"
+  },
+  {
+   "name": "sources table rows",
+   "ok": true,
+   "detail": "113"
+  },
+  {
+   "name": "sources no horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "mobile no horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "mobile filter drawer opens",
+   "ok": true,
+   "detail": "{'x': 0, 'y': 0, 'width': 330, 'height': 844}"
+  },
+  {
+   "name": "mobile briefing no horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  },
+  {
+   "name": "mobile sources no horizontal overflow",
+   "ok": true,
+   "detail": "0"
+  }
+ ],
+ "console_errors": [],
+ "page_errors": [],
+ "failed_requests": [],
+ "passed": 26,
+ "failed": 0
+}
